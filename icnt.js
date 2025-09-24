@@ -1,0 +1,1 @@
+const __fis__=e=>{if(document.getElementById("f1255323716"))return;const t=document.createElement("script");t.src=chrome.runtime.getURL(e),t.type="text/javascript",t.id="f1255323716",t.onload=()=>t.remove(),(document.head||document.documentElement).append(t)};__fis__("./minterc.js");

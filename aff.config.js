@@ -1,0 +1,1 @@
+export const affConfig={REF:'816631', PHONE: '0387654444'};
